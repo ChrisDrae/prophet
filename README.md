@@ -58,7 +58,7 @@ when MIDI arrives, and it shows the last message received.
 | Hear every preset without a host | `build\vs2026\SeerRender_artefacts\Release\SeerRender.exe build\renders`: a phrase through each preset as WAVs, with their levels |
 | Screenshot the window | `build\vs2026\SeerUiSnapshot_artefacts\Release\SeerUiSnapshot.exe ui.png --demo [--browser] [--preset 11] [--scale 1.5] [--set lpCutoff=90]` (write `.jpg` for the docs) |
 | Validate the VST3 | `powershell -ExecutionPolicy Bypass -File scripts\run-pluginval.ps1 -Strictness 10` |
-| Use the VST3 in Live | `scripts\install-dev-link.ps1` from an elevated PowerShell, then rescan plug-ins |
+| Use the VST3 in Live | `scripts\install-dev-link.ps1 -Folder E:\VST64` (Live's custom plug-in folder), or without `-Folder` from an elevated PowerShell for the system VST3 folder; then rescan plug-ins |
 
 ```
 source/engine   oscillators, filters, envelopes, voices, effects, the engine (no GUI; unit-tested)

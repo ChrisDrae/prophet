@@ -16,8 +16,9 @@ carry the keyboard's DAW controls: in Mackie Control mode its buttons send notes
 send pitch bend, which would play and bend the synth. Turn them on in Audio/MIDI Settings if you
 need them.
 
-**In Ableton Live**: run `scripts\install-dev-link.ps1` once from an elevated PowerShell, rescan
-plug-ins, and drop Seer on a MIDI track.
+**In Ableton Live**: run `scripts\install-dev-link.ps1 -Folder <your custom plug-in folder>` once
+(or without `-Folder`, from an elevated PowerShell, for the system VST3 folder), rescan plug-ins,
+and drop Seer on a MIDI track.
 
 Without a MIDI keyboard: click the on-screen keys (lower on a key is louder). Click them once and
 the computer keyboard plays too: `A W S E D F T G Y H U J K` from C3.
